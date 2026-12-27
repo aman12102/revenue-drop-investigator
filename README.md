@@ -3,6 +3,21 @@
 
 ![Revenue bridge](images/revenue_bridge.png)
 
+## Skills shown
+| Skill | Where |
+|---|---|
+| MySQL 8: ETL, data reconciliation, CTEs, window functions | `sql/mysql/` |
+| Cohort analysis | `cohort.py`, `sql/mysql/02_cohort.sql` |
+| Root-cause and variance analysis | `analysis.py` |
+| Pandas, Seaborn, Matplotlib | `cohort.py`, `chart.py` |
+| Streamlit dashboard | `app.py` |
+
+## Cohort retention
+About 14-15% of a cohort buys again in any given later month (simulated data). The MySQL query and
+`cohort.py` were run and agree. Cohorts are based on the first order in this data.
+
+![Cohort retention](images/cohort_retention.png)
+
 ## Answer (synthetic data)
 | Effect | INR crore | Meaning |
 |---|---|---|
