@@ -3,22 +3,7 @@
 
 ![Revenue bridge](images/revenue_bridge.png)
 
-## Skills shown
-| Skill | Where |
-|---|---|
-| MySQL 8: ETL, data reconciliation, CTEs, window functions | `sql/mysql/` |
-| Cohort analysis | `cohort.py`, `sql/mysql/02_cohort.sql` |
-| Root-cause and variance analysis | `analysis.py` |
-| Pandas, Seaborn, Matplotlib | `cohort.py`, `chart.py` |
-| Streamlit dashboard | `app.py` |
-
-## Cohort retention
-About 14-15% of a cohort buys again in any given later month (simulated data). The MySQL query and
-`cohort.py` were run and agree. Cohorts are based on the first order in this data.
-
-![Cohort retention](images/cohort_retention.png)
-
-## Answer (synthetic data)
+## Answer (simulated data)
 | Effect | INR crore | Meaning |
 |---|---|---|
 | Volume | -1.06 | Change in total units sold |
@@ -34,6 +19,21 @@ About 14-15% of a cohort buys again in any given later month (simulated data). T
 2. Review laptop demand and availability
 3. Test whether the smartphone price cut brought enough extra units to pay for itself
 
+## Cohort retention
+About 14-15% of a cohort buys again in any given later month (simulated data). The MySQL query and
+`cohort.py` were run and agree. Cohorts are based on the first order in this data.
+
+![Cohort retention](images/cohort_retention.png)
+
+## Skills shown
+| Skill | Where |
+|---|---|
+| MySQL 8: ETL, data reconciliation, CTEs, window functions | `sql/mysql/` |
+| Cohort analysis | `cohort.py`, `sql/mysql/02_cohort.sql` |
+| Root-cause and variance analysis | `analysis.py` |
+| Pandas, Seaborn, Matplotlib | `cohort.py`, `chart.py` |
+| Streamlit dashboard | `app.py` |
+
 ## Run
     pip install -r requirements.txt
     streamlit run app.py
@@ -44,7 +44,7 @@ For each product: volume = change in total units x previous average price; mix =
 share x previous price; price = change in average price x current units. The three add up to the change.
 
 ## Data and limitations
-- **Synthetic** data (seed 21): 13,229 order lines and 2,868 customers, built to behave like a retailer:
+- Simulated data (seed 21): 13,229 order lines and 2,868 customers, built to behave like a retailer:
   festive-season peaks, weekend demand, repeat buyers, business bulk orders and discounts
 - Planted causes that build up during 2025: fewer West orders, weaker laptop demand and a 10% smartphone
   price cut from March. The tests check that the analysis finds the West and laptop declines

@@ -1,5 +1,6 @@
 """Cohort retention with Pandas and Seaborn. Run: python cohort.py"""
 import matplotlib
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd

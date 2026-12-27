@@ -3,7 +3,7 @@ import altair as alt
 import pandas as pd
 import streamlit as st
 
-from analysis import bridge, drivers, load, summary
+from analysis import bridge, drivers, summary
 from make_data import make_data
 
 st.set_page_config(page_title="Revenue Drop Investigator", layout="wide")
